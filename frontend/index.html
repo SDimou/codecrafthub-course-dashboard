@@ -734,7 +734,7 @@
             <td>
               <div class="actions-cell">
                 <button class="btn btn-success btn-sm edit-btn" data-id="${c.id}">&#9998; Edit</button>
-                <button class="btn btn-danger btn-sm delete-btn" data-id="${c.id}">&#128465; Remove</button>
+                <button class="btn btn-danger btn-sm delete-btn" onclick="handleDelete('${c.id}')">Remove</button>
               </div>
             </td>
           </tr>`).join('');
@@ -758,9 +758,6 @@
 
         coursesContainer.querySelectorAll('.edit-btn').forEach(btn => {
           btn.addEventListener('click', () => openEditModal(btn.dataset.id));
-        });
-        coursesContainer.querySelectorAll('.delete-btn').forEach(btn => {
-          btn.addEventListener('click', () => openDeleteModal(btn.dataset.id));
         });
       }
 
@@ -896,7 +893,7 @@
         }
       });
 
-      function openDeleteModal(id) {
+      function handleDelete(id) {
         const course = courses.find(c => String(c.id) === String(id));
         pendingDeleteId = id;
         deleteModalMsg.textContent = course
