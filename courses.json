@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "Mastering Flask",
+        "description": "Learn how to build REST APIs with Python.",
+        "target_date": "2026-05-21",
+        "status": "In Progress",
+        "created_at": "2026-04-14 19:16:02"
+    },
+    {
+        "id": 2,
+        "name": "Test Course",
+        "description": "This is a test course to delete after",
+        "target_date": "2026-04-22",
+        "status": "Not Started",
+        "created_at": "2026-04-16 19:59:12"
+    }
+]
